@@ -2,6 +2,8 @@
 
 A comprehensive full-stack event management platform built with the MERN stack (MongoDB, Express.js, React, Node.js). EventTech streamlines event planning by connecting users with vendors for venues, catering, photography, decoration, and entertainment services.
 
+The site is live at ->  https://eventtech-frontend.onrender.com
+
 ## 🚀 Features
 
 ### For Users (Event Planners)
@@ -252,9 +254,25 @@ EventTech/
 **Aditya Das**
 - GitHub: [@Aditya10bit](https://github.com/Aditya10bit)
 
-## 📄 License
+## OUTPUT 💻
 
-This project is open source and available under the MIT License.
+<img width="1484" height="846" alt="Screenshot 2026-02-11 191520" src="https://github.com/user-attachments/assets/b54ab61a-e2a5-474d-a7cc-bcad5ab292bf" />
+<img width="1911" height="927" alt="Screenshot 2026-02-11 191549" src="https://github.com/user-attachments/assets/464e5998-90d0-418a-95e7-c72cb14d8246" />
+<img width="1867" height="907" alt="Screenshot 2026-02-11 191603" src="https://github.com/user-attachments/assets/c4674780-a0c2-4f75-8923-1feafa6835be" />
+<img width="1901" height="890" alt="Screenshot 2026-02-11 191618" src="https://github.com/user-attachments/assets/2cbd6a26-e65d-46e4-be12-65be9e60ec7d" />
+<img width="1858" height="909" alt="Screenshot 2026-02-11 191641" src="https://github.com/user-attachments/assets/06dc4336-8347-4baa-b8a2-ac5295e621d3" />
+<img width="1872" height="722" alt="Screenshot 2026-02-11 191803" src="https://github.com/user-attachments/assets/f3efc2bd-6df7-4598-989d-dbf72a0db4bc" />
+<img width="1892" height="925" alt="Screenshot 2026-02-11 191836" src="https://github.com/user-attachments/assets/e9637397-0963-47d2-a2c7-6c2fa3b586f3" />
+<img width="1875" height="909" alt="Screenshot 2026-02-11 191854" src="https://github.com/user-attachments/assets/2f995975-6ba5-4060-a539-aa8c453d5a88" />
+<img width="1102" height="687" alt="Screenshot 2026-02-11 191909" src="https://github.com/user-attachments/assets/0084de70-9a0c-4fad-ae07-7d8654e95094" />
+<img width="1565" height="762" alt="Screenshot 2026-02-11 191933" src="https://github.com/user-attachments/assets/d3230c80-d18c-4011-9de3-115087123278" />
+<img width="1472" height="623" alt="Screenshot 2026-02-11 191955" src="https://github.com/user-attachments/assets/61336e61-23e2-4c97-bd36-44fcab4582f6" />
+<img width="1337" height="830" alt="Screenshot 2026-02-11 192005" src="https://github.com/user-attachments/assets/10f833cc-a3fa-4cdb-87ee-b7dc9cfa8e27" />
+<img width="1077" height="751" alt="Screenshot 2026-02-11 192017" src="https://github.com/user-attachments/assets/3358a83f-1346-4648-bcc8-d30e6ce5b396" />
+
+
+
+
 
 ---
 
